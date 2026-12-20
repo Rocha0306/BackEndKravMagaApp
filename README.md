@@ -1,47 +1,24 @@
-# KravConnect
+# KravConnect API — Spring Boot
 
-API REST desenvolvida para a plataforma KravConnect, com duas implementações independentes: uma em **Go** e outra em **Java com Spring Boot**.
+Segunda implementação do backend do KravConnect, plataforma de gestão para academias de Krav Maga. Desenvolvida em Java, reproduzindo o domínio e as funcionalidades da versão em Go.
 
-## Funcionalidades
+### Stack
+- Java 21
+- Spring Boot
+- Spring Security
+- Spring Data JPA / Hibernate
+- PostgreSQL
+- Flyway
+- JWT
+- Spring Mail
+- Springdoc OpenAPI
+- Maven
 
-- Gerenciamento de usuários.
-- Autenticação e autorização com JWT.
-- Integração com banco de dados.
-- Envio de e-mails.
-- Gerenciamento das funcionalidades da plataforma.
-
-## Implementações
-
-| Linguagem | Tecnologias principais | Repositório |
-|---|---|---|
-| Go | Go, GORM, MySQL, Redis, MongoDB, JWT | [api-krav-maga-app](https://github.com/Rocha0306/api-krav-maga-app) |
-| Java | Java 21, Spring Boot, Spring Security, JPA, PostgreSQL, Flyway, JWT | [BackEndKravMagaApp](https://github.com/Rocha0306/BackEndKravMagaApp) |
-
-## Executando o projeto
-
-### Go
-
-```bash
-git clone https://github.com/Rocha0306/api-krav-maga-app.git
-cd api-krav-maga-app
-go mod download
-go run .
-```
-
-Configure as conexões com os serviços necessários antes de executar.
-
-### Java / Spring Boot
-
-```bash
-git clone https://github.com/Rocha0306/BackEndKravMagaApp.git
-cd BackEndKravMagaApp
-./mvnw spring-boot:run
-```
-
-**Requisitos:** Java 21 e PostgreSQL.
-
-Configure as credenciais do banco de dados e do serviço de e-mail antes de executar.
-
----
-
-**Frontend:** [KravConnect](https://github.com/Rocha0306)
+### Funcionalidades
+- Cadastro e autenticação de usuários.
+- Gestão de academias e vínculos.
+- Gerenciamento de alunos, professores e instrutores.
+- Aulas e controle de presença.
+- Catálogo de produtos.
+- Pagamentos.
+- Envio de e-mails
